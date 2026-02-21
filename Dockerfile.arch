@@ -1,6 +1,6 @@
 # Steam Headless (Arch Linux)
 # (WIP) An Arch variant of the steam-headless image
-# It is curerently my intent to switch to arch as the main 
+# It is curerently my intent to switch to arch as the main
 #   image base once SteamOS 3 is released (pending review)
 #
 FROM archlinux:latest
@@ -484,7 +484,7 @@ ENV \
     NVIDIA_VISIBLE_DEVICES="all"
 
 # Set container configuration environment variables
-# APPIMAGE_EXTRACT_AND_RUN="0" 
+# APPIMAGE_EXTRACT_AND_RUN="0"
 ENV \
     MODE="primary" \
     WEB_UI_MODE="vnc" \
@@ -495,7 +495,7 @@ ENV \
     STEAM_ARGS="-silent" \
     ENABLE_SUNSHINE="true" \
     ENABLE_EVDEV_INPUTS="true" \
-    ENABLE_WOL_POWER_MANAGER="false" 
+    ENABLE_WOL_POWER_MANAGER="false"
 
 # Configure required ports
 ENV \
